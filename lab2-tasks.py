@@ -12,7 +12,7 @@ y = df['Brain Weight(grams)'].values
 x_sum = np.sum(x)
 x_squared_sum=np.sum(x*x)
 n = len(x)
-print("sum of x:",x_sum)
+print("sum of x:",x_sum) #eeeee
 print("Sum of x squared:", x_squared_sum)
 print("Length of x :",n)
 
